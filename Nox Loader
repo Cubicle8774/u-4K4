@@ -1,7 +1,16 @@
+if not game:IsLoaded() then
+	game.Loaded:Wait()
+end
+
 local placeId = game.PlaceId
 
 local function loadScript(url)
-	loadstring(game:HttpGet(url))()
+	local fn, err = loadstring(game:HttpGet(url))
+	if not fn then
+		warn("Failed to load script:", err)
+		return
+	end
+	fn()
 end
 
 if placeId == 2693739238 then -- Thief Life Simulator
@@ -9,7 +18,7 @@ if placeId == 2693739238 then -- Thief Life Simulator
 elseif placeId == 286090429 then -- Arsenal
 	loadScript("https://api.obscuravm.com/scripts/4499066567949513481")
 elseif placeId == 126509999114328 or placeId == 79546208627805 then -- 99 Nights in the Forest (Game & Lobby)
-	loadScript("https://api.obscuravm.com/scripts/2937158304449035799")
+	loadScript("https://api.obscuravm.com/scripts/4253534336209437280")
 elseif placeId == 142823291 then -- Murder Mystery 2
 	loadScript("https://api.obscuravm.com/scripts/2680924317168834919")
 else -- Universal
