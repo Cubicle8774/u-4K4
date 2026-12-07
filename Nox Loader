@@ -15,6 +15,8 @@ end
 
 if placeId == 2693739238 then -- Thief Life Simulator
 	loadScript("https://api.obscuravm.com/scripts/1797180976687878932")
+elseif placeId == 286090429 then -- Arsenal
+	loadScript("https://api.obscuravm.com/scripts/4499066567949513481")
 elseif placeId == 126509999114328 or placeId == 79546208627805 then -- 99 Nights in the Forest (Game & Lobby)
 	loadScript("https://api.obscuravm.com/scripts/4253534336209437280")
 elseif placeId == 142823291 then -- Murder Mystery 2
