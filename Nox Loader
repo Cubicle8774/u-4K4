@@ -21,6 +21,12 @@ elseif placeId == 126509999114328 or placeId == 79546208627805 then -- 99 Nights
 	loadScript("https://api.obscuravm.com/scripts/4253534336209437280")
 elseif placeId == 142823291 then -- Murder Mystery 2
 	loadScript("https://api.obscuravm.com/scripts/2680924317168834919")
+elseif placeId == 2753915549 or placeId == 79091703265657 or placeId == 100117331123089 then -- Blox Fruits (Sea 1 / Sea 2 / Sea 3)
+	loadScript("https://api.obscuravm.com/scripts/5264396846716441355")
+elseif placeId == 537413528 then -- Build A Boat For Treasure
+	loadScript("https://api.obscuravm.com/scripts/3602993561312512544")
+elseif placeId == 16281300371 or placeId == 13772394625 or placeId == 15234596844 then -- Blade Ball (Main / Mode / Training)
+	loadScript("https://api.obscuravm.com/scripts/3156794801998590527")
 else -- Universal
 	loadScript("https://api.obscuravm.com/scripts/8258063336424988564")
 end
