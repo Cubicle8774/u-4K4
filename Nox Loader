@@ -28,7 +28,7 @@ elseif placeId == 537413528 then
 elseif placeId == 16281300371 or placeId == 13772394625 or placeId == 15234596844 then
 	loadScript("https://api.obscuravm.com/scripts/3156794801998590527")
 elseif placeId == 76558904092080 or placeId == 129009554587176 or placeId == 131884594917121 or placeId == 84980181568016 or placeId == 6127444650 then
-	loadScript("https://api.obscuravm.com/scripts/3156794801998590527")
+	loadScript("https://api.obscuravm.com/scripts/4820167573452247460")
 else
 	loadScript("https://api.obscuravm.com/scripts/8258063336424988564")
 end
