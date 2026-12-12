@@ -13,20 +13,22 @@ local function loadScript(url)
 	fn()
 end
 
-if placeId == 2693739238 then -- Thief Life Simulator
+if placeId == 2693739238 then
 	loadScript("https://api.obscuravm.com/scripts/1797180976687878932")
-elseif placeId == 286090429 then -- Arsenal
+elseif placeId == 286090429 then
 	loadScript("https://api.obscuravm.com/scripts/4499066567949513481")
-elseif placeId == 126509999114328 or placeId == 79546208627805 then -- 99 Nights in the Forest (Game & Lobby)
+elseif placeId == 126509999114328 or placeId == 79546208627805 then
 	loadScript("https://api.obscuravm.com/scripts/4253534336209437280")
-elseif placeId == 142823291 then -- Murder Mystery 2
+elseif placeId == 142823291 then
 	loadScript("https://api.obscuravm.com/scripts/2680924317168834919")
-elseif placeId == 2753915549 or placeId == 79091703265657 or placeId == 100117331123089 then -- Blox Fruits (Sea 1 / Sea 2 / Sea 3)
+elseif placeId == 2753915549 or placeId == 79091703265657 or placeId == 100117331123089 then
 	loadScript("https://api.obscuravm.com/scripts/5264396846716441355")
-elseif placeId == 537413528 then -- Build A Boat For Treasure
+elseif placeId == 537413528 then
 	loadScript("https://api.obscuravm.com/scripts/3602993561312512544")
-elseif placeId == 16281300371 or placeId == 13772394625 or placeId == 15234596844 then -- Blade Ball (Main / Mode / Training)
+elseif placeId == 16281300371 or placeId == 13772394625 or placeId == 15234596844 then
 	loadScript("https://api.obscuravm.com/scripts/3156794801998590527")
-else -- Universal
+elseif placeId == 76558904092080 or placeId == 129009554587176 or placeId == 131884594917121 or placeId == 84980181568016 or placeId == 6127444650 then
+	loadScript("https://api.obscuravm.com/scripts/3156794801998590527")
+else
 	loadScript("https://api.obscuravm.com/scripts/8258063336424988564")
 end
